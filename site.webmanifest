@@ -1,0 +1,20 @@
+{
+ "name": "Neenah Water Damage Pros",
+ "short_name": "Neenah WD Pros",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "theme_color": "#242C34",
+ "background_color": "#1C2228",
+ "display": "browser",
+ "start_url": "/"
+}
